@@ -15,5 +15,5 @@ I'm an Electrical Engineer and a Student of Alt School currently enrolled in the
 
 ---
 
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=bolajiayodeji&show_icons=true&include_all_commits=true&hide_border=true" alt="Bolaji's GitHub stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bolajiayodeji&langs_count=8&layout=compact&hide_border=true" alt="Bolaji's GitHub stats" /> |
+| <img align="center" src="https://github-readme-stats.vercel.app/api?username=inyiama-ifeanyi&show_icons=true&include_all_commits=true&hide_border=true" alt="Ifeanyi's GitHub stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inyiama-ifeanyi&langs_count=8&layout=compact&hide_border=true" alt="Ifeanyi's GitHub stats" /> |
 | ------------- | ------------- |
